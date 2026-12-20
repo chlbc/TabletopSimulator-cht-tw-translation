@@ -1,8 +1,9 @@
-# 桌遊模擬器－繁體中文（台灣）翻譯模組
+# 桌遊模擬器－繁體中文（台灣）legacy 版翻譯模組
 
 ## 簡介
 
 此為[桌遊模擬器](https://store.steampowered.com/app/286160/Tabletop_Simulator/)的繁體中文（台灣）翻譯模組。
+**適用於 legacy 舊版**，使用前請至本遊戲之 Steam 設定中切換為 legacy 版本。
 
 本翻譯以 chinming17 大大的[〈正體中文化 Traditional Chinese）〉](https://steamcommunity.com/sharedfiles/filedetails/?id=2379619881)翻譯模組為基底，
 進一步進行在地化、用詞統一之處理，
@@ -25,11 +26,12 @@
 
 ---
 
-# Tabletop Simulator - Traditional Chinese (Taiwan) Translation Mod
+# Tabletop Simulator - Traditional Chinese (Taiwan) Translation Mod for Legacy Version
 
 ## Introduction
 
 This is a Traditional Chinese (Taiwan) translation mod for [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/).
+For the **legacy version only**. Before use, please switch to the legacy version in this game′s Steam settings.
 
 This translation is based on chinming17’s [“正體中文化 Traditional Chinese”](https://steamcommunity.com/sharedfiles/filedetails/?id=2379619881) translation mod,
 with further localization and terminology standardization,
