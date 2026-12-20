@@ -7,8 +7,7 @@
 適用於 lagacy 舊版的模組：[legacy](./legacy/)
 
 本翻譯使用 LLM 進行初步翻譯，
-而後進行在地化、用詞統一之處理，
-並修正少量可能之翻譯錯誤與錯置情況。
+而後進行校正、在地化、用詞統一之處理。
 
 若有任何建議或發現有翻譯錯誤等情況，
 歡迎發 Issue、Discussion 或 PR。
@@ -29,8 +28,7 @@ This is a Traditional Chinese (Taiwan) translation module for [Tabletop Simulato
 For the lagacy version: [legacy](./legacy/)
 
 This translation uses an LLM for the initial translation,
-followed by localization and terminology standardization,
-along with corrections to a small number of potential translation errors and misplaced translations。
+followed by proofreading, localization, and terminology standardization。
 
 If you have any suggestions or find any translation errors,
 feel free to submit an issue, discussion or PR.
