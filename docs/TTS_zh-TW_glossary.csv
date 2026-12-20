@@ -102,7 +102,7 @@
 遊戲物件,Custom Object,自訂物件,
 遊戲物件,Saved Objects,已儲存物件,
 遊戲物件,Table,桌面,遊戲桌；Tables 為選單時譯「桌子」
-遊戲物件,Table Flip / Flip the table,掀桌,
+遊戲物件,Table Flip / Flip the table,翻桌,
 遊戲物件,Table Builder,桌子建構器,
 遊戲物件,Board,遊戲板,
 遊戲物件,Card,卡牌,撲克牌類則用「撲克牌」
@@ -297,7 +297,7 @@
 區域與工具,Text Tool,文字工具,
 區域與工具,3D Text,3D 文字,
 區域與工具,Pixel Paint,像素繪圖,
-區域與工具,Top Bar,頂端列,
+區域與工具,Top Bar,上方工具列,
 區域與工具,Global Menu,全域選單,
 區域與工具,Context Menu,右鍵選單,Contextual →「情境」
 區域與工具,Object Menu,物件選單,
@@ -427,7 +427,7 @@
 輸入與按鍵,Gamepad,遊戲手把,
 輸入與按鍵,Controller,控制器,VR 與手把皆用
 輸入與按鍵,Binding / Bind,按鍵配置 / 配置,
-輸入與按鍵,Hotkey,快捷鍵,
+輸入與按鍵,Hotkey,快速鍵,
 輸入與按鍵,Modifier,修飾鍵,
 輸入與按鍵,Alternate Actions,替代動作,
 輸入與按鍵,Key,按鍵,

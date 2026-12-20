@@ -25,7 +25,7 @@ ui.workshop.thumbnail_optional.label,Workshop upload field label for an optional
 ui.tutorial.deck.pick_up.gamepad.instruction,Legacy tutorial instruction for picking up a whole card deck. Preserve <Right Bumper> controller-button token.,<Right Bumper> and hold your pointer on the deck.,按住 <Right Bumper>，將指標停在牌堆上。
 ui.tutorial.deck.draw.gamepad.instruction,Legacy tutorial instruction for drawing one card by dragging quickly from a deck. Preserve <Right Bumper> controller-button token.,<Right Bumper> and quickly drag away from the deck.,按下 <Right Bumper> 並快速拖離牌堆。
 ui.tutorial.object_menu.mouse.instruction,Legacy mouse tutorial instruction for opening an object's context menu. Preserve <Right Click> token.,<Right Click> on an object to open its menu.,在物件上按 <Right Click> 即可開啟其選單。
-ui.files.root_folder.label,"File/library breadcrumb for the top-level folder. Angle brackets are visible punctuation, not control tokens.",<Root Folder>,<根資料夾>
+ui.files.root_folder.label,"File/library breadcrumb for the top-level folder. Angle brackets are visible punctuation, not control tokens.",<Root Folder>,〈根目錄〉
 ui.tutorial.deck.pick_up.vr.instruction,Legacy VR tutorial instruction for picking up a whole card deck. {0} is the controller control; angle brackets form its cue. Hand means the VR hand here.,<{0}> and hold your hand on the deck.,按住 <{0}>，將手放在牌堆上。
 ui.tutorial.deck.draw.vr.instruction,Legacy VR tutorial instruction for drawing one card quickly from a deck. {0} is the controller control; preserve angle brackets.,<{0}> and quickly drag away from the deck.,按下 <{0}> 並快速拖離牌堆。
 ui.settings.network_access.destinations.one_pending.status,Network permissions summary for exactly one distinct requested network destination awaiting a decision.,1 destination pending,1 個目的地待處理
@@ -101,7 +101,7 @@ ui.game_options.permissions.combine.tooltip,Host permission help for merging obj
 ui.game_options.permissions.joints.tooltip,Host permission help for making or removing physical links between objects.,Allows players to create or destroy joints.,允許玩家建立或移除關節。
 ui.game_options.permissions.notes.tooltip,Host permission help for editing shared notebook pages and on-screen notes.,Allows players to edit the notebook or text on screen.,允許玩家編輯筆記本或畫面上的文字。
 ui.game_options.permissions.flick.tooltip,Host permission help for launching tabletop objects with the flick tool.,Allows players to flick objects.,允許玩家彈射物件。
-ui.game_options.permissions.flip_table.tooltip,Host permission help for the action that physically overturns the table.,Allows players to flip the table.,允許玩家掀桌。
+ui.game_options.permissions.flip_table.tooltip,Host permission help for the action that physically overturns the table.,Allows players to flip the table.,允許玩家翻桌。
 ui.game_options.permissions.scale.tooltip,Host permission help for making tabletop objects larger or smaller.,Allows players to increase or decrease the size of objects.,允許玩家放大或縮小物件。
 ui.game_options.permissions.teams.tooltip,Host permission help for changing team membership.,Allows players to join or leave teams.,允許玩家加入或離開隊伍。
 ui.game_options.permissions.lock.tooltip,Host permission help for preventing or allowing physical movement of objects; not security locking.,Allows players to lock and unlock objects in place.,允許玩家鎖定與解鎖物件。
@@ -156,7 +156,7 @@ ui.objects.arms.square_ace.name,Object library name: square weapons-suit token w
 ui.objects.arms.square_blank.name,Object library name: blank square weapons-suit token. Arms means weapons.,Arms Square Blank,紋章板塊（空白）
 ui.input.objects.arrange_rows.cue,Contextual action arranging held objects into the number of rows chosen with number keys.,Arrange Rows,排列成列
 ui.tools.line.title,Legacy tool title for drawing measuring lines and pointing arrows.,Arrow/Line Tool,箭頭／線條工具
-ui.tutorial.time.toolbar.instruction,Tutorial tip for the host-only undo/redo arrows in the top toolbar.,The arrows next to the Top Bar rewind or fast-forward time (host only).,頂端列旁的箭頭可倒轉或快轉時間（僅限房主）。
+ui.tutorial.time.toolbar.instruction,Tutorial tip for the host-only undo/redo arrows in the top toolbar.,The arrows next to the Top Bar rewind or fast-forward time (host only).,上方工具列旁的箭頭可倒轉或快轉時間（僅限房主）。
 ui.settings.network_access.policy.ask.label,Network permission policy that asks the player to review unfamiliar destinations.,Ask Me,每次詢問
 ui.ui_builder.assets.name.placeholder,Custom UI asset name field; the name identifies the asset in UI Builder interfaces.,Asset name,資產名稱
 ui.custom.assetbundle.type,Unity AssetBundle asset type shown in custom-object menus. Keep AssetBundle unchanged.,AssetBundle,AssetBundle
@@ -215,7 +215,7 @@ ui.objects.monsters.black_dragon.name,Fantasy figurine name for a black dragon.,
 ui.objects.pieces.black.name,Object library name for a generic black playing piece.,Black Piece,黑色棋子
 ui.players.blindfold.button,Player action putting on or removing a blindfold to hide the table from their own view.,Blindfold,矇眼
 ui.players.blindfold.status,Player status explaining that a blindfolded player cannot see the table.,Blindfolded (Can't see),已矇眼（看不見）
-ui.players.block.placeholder_confirmation,Legacy block-player confirmation template. <Player> is a visible placeholder for a player's name.,Block <Player>?,要封鎖 <玩家> 嗎？
+ui.players.block.placeholder_confirmation,Legacy block-player confirmation template. <Player> is a visible placeholder for a player's name.,Block <Player>?,要封鎖 <Player> 嗎？
 ui.players.block.confirmation,Confirmation before blocking a player; {0} is the player's name.,Block {0}?,要封鎖 {0} 嗎？
 ui.objects.blocks.category,Object library category for toy building blocks.,Blocks,積木
 ui.colors.blue.label,Color name used for tabletop objects and the blue player seat.,Blue,藍色
@@ -300,7 +300,7 @@ ui.settings.display.frame_cap.label,Display toggle limiting the game's frame rat
 ui.objects.card.name,"One playing card, distinct from an entire deck and from an interface card.",Card,卡牌
 ui.game_options.game_info.tags.card_games.label,Game-category tag for card games.,Card Games,卡牌遊戲
 ui.game_options.hands.card_hands.title,"Options section for player card-holding zones; hands are card areas, not body parts.",Card Hands,手牌
-ui.settings.other.single_card_deck_hotkeys.label,Input preference allowing a single card to use shortcuts normally reserved for decks.,Card Is A Deck For Hotkeys,將單張卡牌視為牌堆以使用快捷鍵
+ui.settings.other.single_card_deck_hotkeys.label,Input preference allowing a single card to use shortcuts normally reserved for decks.,Card Is A Deck For Hotkeys,將單張卡牌視為牌堆以使用快速鍵
 ui.settings.hands.card_scale.label,Preference controlling card size in the player's hand area.,Card Scale,卡牌縮放
 ui.games.classic.cardbot.name,Game/asset title CardBot; preserve proper-name spelling.,CardBot,CardBot
 ui.objects.cardbots.head_deck.name,CardBots card deck containing head parts. CardBots is a game/asset name.,CardBots Head Deck,CardBots 頭部牌堆
@@ -416,7 +416,7 @@ ui.settings.title,Main configuration window title. Settings is the player-facing
 ui.tutorial.completed.legacy_message,Legacy tutorial completion message explaining how to return to the main menu. Preserve line breaks and translated menu names.,"Congratulations! You finished the tutorial!
 To leave, click the 'Menu' button on the Top Bar,
 then click 'Main Menu'.","恭喜！您已完成教學！
-若要離開，請點擊頂端列上的「選單」按鈕，
+若要離開，請點擊上方工具列上的「選單」按鈕，
 再點擊「主選單」。"
 ui.server_browser.connect.button,Action connecting to a selected multiplayer server; imperative verb.,Connect,連線
 ui.chat.irc_connect.button,Legacy chat action connecting to the IRC service. Keep IRC unchanged.,Connect to IRC,連線到 IRC
@@ -435,7 +435,7 @@ UDP 4380（輸出）"
 ui.players.connection.connecting.tooltip,Connection status while establishing a link to a specific player.,Connecting to this player.,正在連線到這位玩家。
 ui.connection.connecting.status,Status while connecting to a multiplayer server; ellipsis indicates work in progress.,Connecting...,連線中…
 ui.console.title,Developer/game command console window title; not a game controller or piece of furniture.,Console,主控台
-ui.settings.other.console.hotkey_lock.label,Console preference for locking its activation hotkey behavior.,Console Hotkey Lock,主控台快捷鍵鎖定
+ui.settings.other.console.hotkey_lock.label,Console preference for locking its activation hotkey behavior.,Console Hotkey Lock,主控台快速鍵鎖定
 ui.console.aliases.category,Console help category listing command aliases; no formatting placeholders.,Aliases,別名
 ui.console.commands.category,Console help category listing executable commands; no formatting placeholders.,Commands,指令
 ui.console.variables.category,Console help category listing configurable variables; no formatting placeholders.,Variables,變數
@@ -608,7 +608,7 @@ ui.settings.interface.notes_visible.tooltip,Interface setting help for displayin
 ui.settings.other.keyboard.vr.tooltip,On-screen keyboard policy help showing it only when playing in VR.,Display the on-screen keyboard if you are playing in VR.,若您正在使用 VR 遊玩，則顯示螢幕鍵盤。
 ui.settings.interface.keyboard.visible.tooltip,Help for displaying the software on-screen keyboard.,Display the on-screen keyboard.,顯示螢幕鍵盤。
 ui.settings.interface.player_names_visible.tooltip,Interface setting help for the player-name area at the top right.,Display the player names on the top right.,在右上角顯示玩家名稱。
-ui.settings.interface.toolbar_visible.tooltip,Interface setting help for the top menu toolbar.,Show the Top Bar.,顯示頂端列。
+ui.settings.interface.toolbar_visible.tooltip,Interface setting help for the top menu toolbar.,Show the Top Bar.,顯示上方工具列。
 ui.settings.interface.tools_visible.tooltip,Interface setting help for the tool menu at the top left.,Show Tools at the top left.,在左上角顯示工具。
 ui.measurement.distance.label,Label for a measured spatial distance between tabletop points or objects.,Distance,距離
 ui.settings.other.keyboard.disabled.tooltip,On-screen keyboard policy help for hiding it entirely.,Do not show the on-screen keyboard.,不顯示螢幕鍵盤。
@@ -727,12 +727,12 @@ ui.game_options.permissions.flicking.label,Host permission label allowing the fl
 ui.custom.coin.behavior.tooltip,Custom coin type help: the coin tumbles in the air when thrown.,Flips in the air when thrown.,拋出時會在空中翻轉。
 ui.input.objects.flip.label,Object action turning a tabletop object over to its opposite face.,Flip,翻面
 ui.input.objects.flip_other_axis.label,Alternative object-flip control using the other horizontal axis.,Flip Other Axis,翻轉其他軸向
-ui.table.flip.confirmation,Confirmation before physically overturning the table.,Flip the table?,要掀桌嗎？
+ui.table.flip.confirmation,Confirmation before physically overturning the table.,Flip the table?,要翻桌嗎？
 ui.vr.floor.label,VR calibration/action label for the floor plane or height.,Floor,地板
 ui.objects.backgrounds.floor_of_mist.name,Environment background title describing a low layer of mist.,Floor Of Mist,霧中地面
 ui.input.camera.fly_down.label,Free-camera control moving vertically downward.,Fly Down,下降
-ui.input.camera.fly_up.label,Free-camera control moving vertically upward.,Fly Up,上升
-ui.input.camera.fly_vertical.label,Control binding axis combining vertical upward and downward flight.,Fly Up & Down,上升與下降
+ui.input.camera.fly_up.label,Free-camera control moving vertically upward.,Fly Up,上昇
+ui.input.camera.fly_vertical.label,Control binding axis combining vertical upward and downward flight.,Fly Up & Down,上昇與下降
 ui.fog.height.label,Fog of War setting controlling the height of the obscuring fog layer.,Fog Height,迷霧高度
 ui.tools.fog_of_war.title,Tool/zone name for hiding unexplored or unseen parts of a tabletop game.,Fog of War,戰爭迷霧
 ui.fog.tags.title,Editor heading for the interaction tags of a Fog of War zone.,Fog of War Tags,戰爭迷霧標籤
@@ -790,7 +790,7 @@ ui.objects.glue.button,Object action joining objects together as a glued attachm
 ui.games.classic.go.name,"Classic board game Go; use the established localized game name, not an imperative meaning move.",Go,圍棋
 ui.time.rewind_step.tooltip,Time-control action help moving back ten seconds through saved table history.,Go back 10 seconds in time.,將時間倒轉 10 秒。
 ui.help.time.history.tooltip,Time-control help for undoing and redoing tabletop changes to correct mistakes.,Go back and forward in time to fix any mistakes.,在時間中往前或往後調整，以修正任何失誤。
-ui.help.time.history_toolbar.tooltip,Legacy control help for table rewind/redo and the top-toolbar arrows.,Go back and forward in time to fix any mistakes. You can also use the arrows on the Top Bar to rewind and forward time.,在時間中往前或往後調整，以修正任何失誤。您也可以使用頂端列上的箭頭來倒轉與快轉時間。
+ui.help.time.history_toolbar.tooltip,Legacy control help for table rewind/redo and the top-toolbar arrows.,Go back and forward in time to fix any mistakes. You can also use the arrows on the Top Bar to rewind and forward time.,在時間中往前或往後調整，以修正任何失誤。您也可以使用上方工具列上的箭頭來倒轉與快轉時間。
 ui.time.fast_forward_step.tooltip,Time-control action help moving forward ten seconds through saved table history.,Go forward 10 seconds in time.,將時間快轉 10 秒。
 ui.input.pdf.go_to_page.cue,Contextual action choosing a PDF page by typing its number.,Go to Page,前往頁面
 ui.objects.monsters.goblin.name,Fantasy figurine name for a goblin; use established fantasy terminology.,Goblin,哥布林
@@ -837,7 +837,7 @@ ui.input.grouping.label,Help topic about grouping tabletop objects.,Grouping,群
 ui.zone.layout.groups.tab,Layout zone tab for how objects are arranged into groups. Context: UI/UIFrontEnd.Zones.cs.,Groups,群組
 ui.joint.hinge.tab,Joint editor tab for a hinge connection between physical objects.,Hinge,鉸鏈
 ui.help.host_commands.heading,Help heading for commands available to the multiplayer host.,Host Commands,房主指令
-ui.settings.other.hand_hotkey_draw.label,Input setting for drawing components from a player's card hand using hotkeys.,Hand Component Hotkey Draw,手牌元件快捷鍵抽牌
+ui.settings.other.hand_hotkey_draw.label,Input setting for drawing components from a player's card hand using hotkeys.,Hand Component Hotkey Draw,手牌元件快速鍵抽牌
 ui.settings.other.hand_minimized_size.label,Interface slider for the minimized card-hand view size. Context: Managers/MiscSettingsCatalog.cs.,Hand Minimized Size,手牌縮小時的大小
 ui.settings.other.hand_view.label,Settings label for the on-screen view of a player's card hand. Context: Managers/VRSettingsCatalog.cs.,Hand View,手牌檢視
 ui.settings.vr.hand_view_angle.label,VR slider for the viewing angle of the player's card-hand display. Context: Managers/VRSettingsCatalog.cs.,Hand View Angle,手牌檢視角度
@@ -954,7 +954,7 @@ ui.common.assets.image_url.label,Field label for a direct image address; retain 
 ui.custom.dice.image.tooltip,Custom Dice image field help. The artwork must follow the texture template for the selected dice type; the template is exported with the Save Template button in the Object Creator. Save Template and Object Creator are UI names.,Artwork laid out on the template for this dice type. Get the template with Save Template in the Object Creator.,依此骰子類型的範本排版的圖樣。請在物件建立器中使用「儲存範本」取得範本。
 ui.settings.theme_editor.import_export.action,Theme editor popup offering Steam publishing and browsing plus text import/export.,Import/Export...,匯入／匯出…
 ui.workshop.invalid_id.error,Workshop upload validation error for an invalid numeric Workshop item ID. Context: Managers/WorkshopMenuSession.cs.,Invalid Workshop ID.,工作坊 ID 無效。
-ui.settings.graphics.anisotropic_filtering.tooltip,Graphics setting tooltip explaining clearer textures viewed at an angle. Context: Settings/Config/ConfigGraphics.cs.,Improves texture quality at angles. Recommended on unless starved for performance.,提升斜角觀看時的貼圖品質。除非效能吃緊，否則建議開啟。
+ui.settings.graphics.anisotropic_filtering.tooltip,Graphics setting tooltip explaining clearer textures viewed at an angle. Context: Settings/Config/ConfigGraphics.cs.,Improves texture quality at angles. Recommended on unless starved for performance.,提昇斜角觀看時的貼圖品質。除非效能吃緊，否則建議開啟。
 ui.server_browser.players_online.suffix,Short suffix after the count of people currently playing Tabletop Simulator. Context: UI/UIFrontEnd.Servers.cs.,In-Game,遊戲中
 ui.measure.unit.inch.option,Measurement tool unit choice for inches. Context: UI/UIFrontEnd.ToolOptions.cs.,Inch,英吋
 ui.measure.inch_size.label,Measurement setting for the size of one displayed inch unit.,Inch Size,英吋大小
@@ -1057,11 +1057,11 @@ ui.credits.roles.lead_code_design.label,"Developer credits listing project leade
 ui.main_menu.tutorial.tooltip,Main-menu tooltip inviting the player to learn basic controls.,Learn the basics in this short tutorial.,透過這個簡短的教學學習基本操作。
 ui.common.direction.left.label,"Left direction or alignment choice, including window docking. Context: UI/MenuLayout.cs.",Left,左
 ui.settings.vr.left_pad_down.label,VR setting assigning the lower part of the left controller pad. Context: Managers/VRSettingsCatalog.cs.,Left Pad Down,左觸控板下壓
-ui.settings.vr.left_tool_hotkeys.label,VR checkbox enabling tool hotkeys on the left controller. Context: Managers/VRSettingsCatalog.cs.,Left Tool Hotkeys,左側工具快捷鍵
+ui.settings.vr.left_tool_hotkeys.label,VR checkbox enabling tool hotkeys on the left controller. Context: Managers/VRSettingsCatalog.cs.,Left Tool Hotkeys,左側工具快速鍵
 ui.settings.theme_editor.allow_game_theme.label,Theme editor top-right checkbox: automatically use a theme supplied by the loaded game when available.,Use Game Theme When Possible,可用時使用遊戲主題
 ui.tutorial.inspect.introduction,Tutorial introduction to inspecting an object more closely. Context: Managers/TutorialManager.cs.,Let's get a better look!,來仔細看看吧！
 ui.game_options.turns.pass_turns.tooltip,Turn settings tooltip allowing the player to choose the recipient player color when passing a turn. Context: Managers/SessionMenuModel.cs.,Lets players choose which color to pass their turn to.,讓玩家選擇要將回合傳遞給哪個顏色。
-ui.input.lift_height.label,Object manipulation setting for height above the surface while held. Context: UI/UIFrontEnd.Toolbar.cs.,Lift Height,抬升高度
+ui.input.lift_height.label,Object manipulation setting for height above the surface while held. Context: UI/UIFrontEnd.Toolbar.cs.,Lift Height,抬昇高度
 ui.settings.theme_editor.light.option,Interface theme choice with a light background; not a lamp or low weight. Context: UI/UIFrontEnd.Themes.cs.,Light,淺色
 ui.game_options.lighting.light_color.label,Session lighting field for the main light's color. Context: Managers/SessionMenuModel.cs.,Light Color,燈光顏色
 ui.game_options.lighting.light_intensity.label,Session lighting slider for the main light's brightness. Context: UI/UIFrontEnd.Session.cs.,Light Intensity,燈光強度
@@ -1273,8 +1273,8 @@ ui.zone.fog.hide_objects.tooltip,Fog zone tooltip explaining object concealment 
 ui.object.drag_selectable.tooltip,"Object property tooltip controlling inclusion in drag selection, with a modifier-key override. Context: Player Actions/ObjectMenuActions.cs.","Objects will only be included in a drag selection if this is enabled, or if the player holds the key.",僅在啟用此選項，或玩家按住該按鍵時，物件才會被納入拖曳框選。
 ui.network.proxy.oceania.option,Proxy-server region choice for Oceania.,Oceanic Proxy,大洋洲代理伺服器
 game.component.shape.octagon.name,Eight-sided geometric component shape name. Context: NetPhysObject/Components/Type/TableObject.cs.,Octagon,八邊形
-ui.common.off.option,Disabled choice for an optional setting. Context: Managers/VRSettingsCatalog.cs.,Off,關
-ui.common.on.option,"Enabled choice for an optional setting, the opposite of ui.common.off.option (Off). Short.",On,開
+ui.common.off.option,Disabled choice for an optional setting. Context: Managers/VRSettingsCatalog.cs.,Off,關閉
+ui.common.on.option,"Enabled choice for an optional setting, the opposite of ui.common.off.option (Off). Short.",On,開啟
 ui.common.position.offset.label,Field label for a positional displacement from the starting or reference position. Context: Lua/LuaObject.cs.,Offset,偏移
 ui.game_options.grid.offset_x.label,Grid settings field for positional offset along its X axis. Context: UI/UIFrontEnd.Session.cs.,Offset X,偏移 X
 ui.game_options.grid.offset_y.label,Grid settings field for its displayed Y offset; tabletop grid uses the second surface axis. Context: Player Actions/ObjectMenuActions.cs.,Offset Y,偏移 Y
@@ -1288,7 +1288,7 @@ ui.settings.other.keyboard.echo_duration.label,On-screen keyboard setting for ho
 ui.settings.other.keyboard.scale.label,On-screen keyboard setting for display size. Context: Managers/MiscSettingsCatalog.cs.,On-Screen Keyboard Scale,螢幕鍵盤縮放
 ui.tutorial.flip_table.introduction,Final tutorial instruction inviting the player to flip the table using the top toolbar. Preserve the intentional line breaks.,"One Last Thing! Time for some mayhem!
 Press the 'Flip' button on the Top Bar!","最後一件事！來製造一點混亂吧！
-按下頂端列上的「掀桌」按鈕！"
+按下上方工具列上的「翻面」按鈕！"
 ui.multiplayer.host_server.visibility.invite.tooltip,Server visibility tooltip restricting joining to invited players.,Only invited people can join.,只有受邀的人才能加入。
 ui.game_options.hands.visibility.owner.option,Hand visibility choice showing cards only to that hand's owner. Context: Managers/SessionMenuModel.cs.,Only the hand owner can see in their hand.,只有手牌擁有者能看見自己的手牌。
 ui.multiplayer.host_server.visibility.friends.tooltip,Server visibility tooltip restricting joining to the host's Steam friends.,Only your friends can join.,只有您的好友能加入。
@@ -1404,12 +1404,12 @@ ui.settings.general.players.portraits.label,Setting displaying floating Steam av
 ui.common.position.label,"Spatial position field or section heading for an object, grid or joint. Context: UI/UIFrontEnd.Joints.cs.",Position,位置
 ui.joint.connected_anchor.tooltip,Joint tooltip for its anchor coordinates relative to the connected Rigidbody; Rigidbody is Unity's physical-body type. Context: UI/MenuForm.cs.,Position of the anchor relative to the connected Rigidbody.,錨點相對於所連接剛體的位置。
 ui.settings.graphics.post_aa.label,Graphics setting for post-processing anti-aliasing. Context: Settings/Config/ConfigGraphics.cs.,Post AA,後處理反鋸齒
-ui.settings.graphics.sharpen.tooltip,Graphics tooltip explaining the sharpening filter's texture clarity effect. Context: Settings/Config/ConfigGraphics.cs.,Post processing sharpen effect to enhance the clarity of textures.,後處理銳化效果，可提升貼圖的清晰度。
+ui.settings.graphics.sharpen.tooltip,Graphics tooltip explaining the sharpening filter's texture clarity effect. Context: Settings/Config/ConfigGraphics.cs.,Post processing sharpen effect to enhance the clarity of textures.,後處理銳化效果，可提昇貼圖的清晰度。
 ui.help.drawing.precision.description,"Drawing help for locked surfaces, color and line thickness; preserve +/- key notation.","Precise drawing, draw on locked objects, and change the color. +/- to scale the thickness.",精準繪圖，可在已鎖定的物件上繪製並變更顏色。按 +/- 可調整粗細。
 ui.settings.graphics.quality_preset.label,Graphics setting selecting a predefined quality level. Context: Settings/Config/ConfigDisplay.cs.,Preset Quality,預設品質組合
 ui.settings.presets.label,Label for a collection of predefined setting combinations.,Presets,預設組合
 ui.tutorial.camera.reset_mouse.instruction,Tutorial instruction to restore the default camera view with Space. Preserve control tokens <Space>.,Press <Space> to reset the camera.,按下 <Space> 即可重設視角。
-ui.help.interface.hide_screenshot.description,Help instruction for hiding UI or taking high-resolution screenshots; preserve F11 and SHIFT + F11 bindings.,Press F11 to quickly hide the UI. SHIFT + F11 for HD Screenshots,按 F11 可快速隱藏介面。按 SHIFT + F11 可擷取高畫質截圖。
+ui.help.interface.hide_screenshot.description,Help instruction for hiding UI or taking high-resolution screenshots; preserve F11 and SHIFT + F11 bindings.,Press F11 to quickly hide the UI. Shift + F11 for HD Screenshots,按 F11 可快速隱藏介面。按 SHIFT + F11 可擷取高畫質截圖。
 ui.help.objects.pick_up.description,Help explaining the delay distinguishing an entire stack or deck from one drawn item.,"Press and hold the left mouse button to pick up objects. Grab and hold to pick up stacks and decks. To grab a single item from stacks and decks, grab and move your mouse off the deck quickly.",按住滑鼠左鍵可拿起物件。抓住並按住可拿起堆疊與牌堆。若要從堆疊或牌堆中抓取單一項目，請抓取後迅速將滑鼠移開牌堆。
 ui.tutorial.move_deck.touch.instruction,Touch tutorial instruction for lifting the whole deck after a short hold. Context: Managers/TutorialManager.cs.,"Press and hold your finger on the deck for a second, then drag.",用手指按住牌堆一秒，然後拖曳。
 ui.help.camera.quick_zoom.description,Help for zooming to the pointer using the displayed binding or middle mouse button.,Use the displayed control or the middle mouse button to quickly zoom to where your mouse is pointing.,使用畫面上顯示的操作或滑鼠中鍵，快速縮放到滑鼠所指的位置。
@@ -1429,7 +1429,7 @@ ui.common.visibility.private.option,Visibility option restricting access to the 
 ui.settings.other.chat.profanity_filter.label,Chat checkbox filtering offensive language. Context: UI/UIFrontEnd.Chat.cs.,Profanity Filter,髒話過濾
 ui.common.progress.label,Progress indicator label for an ongoing operation. Context: UI/MenuStyleGallery.cs.,Progress,進度
 ui.game_options.grid.projection.label,Grid setting for projecting grid lines onto scene surfaces.,Projection,投影
-ui.players.promote.action,Host moderation action granting elevated permissions to a player; does not make them host or Game Master. Context: UI/UIFrontEnd.Players.cs.,Promote,升為管理員
+ui.players.promote.action,Host moderation action granting elevated permissions to a player; does not make them host or Game Master. Context: UI/UIFrontEnd.Players.cs.,Promote,陞為管理員
 ui.players.role.promoted.label,Player list status for a player granted elevated permissions by the host. Context: UI/UIFrontEnd.Players.cs.,Promoted,管理員
 ui.games.tags.props.label,Workshop component category for scenery and miscellaneous physical props. Context: Global Types/GameTags.cs.,Props,道具
 ui.network.proxy.label,Network setting for relaying multiplayer connections through a proxy server.,Proxy,代理伺服器
@@ -1462,7 +1462,7 @@ ui.object.rotations.heading,Object editor section for predefined orientations or
 game.classic.rpg.name,Built-in role-playing sandbox game or table name; RPG means role-playing game. Context: Managers/NetworkUI.cs.,RPG,RPG
 ui.input.rpg_attack.label,Control action triggering a role-playing figurine attack animation.,RPG Attack,RPG 攻擊
 game.component.dice.rpg.name,Built-in die intended for role-playing games.,RPG Die,RPG 骰子
-ui.credits.assets.rpg_protofactor.label,Credit for animated RPG miniatures by Protofactor; retain creator name.,RPG Figurines - Protofactor,RPG 人偶 - Protofactor
+ui.credits.assets.rpg_protofactor.label,Credit for animated RPG miniatures by Protofactor; retain creator name.,RPG Figurines - Protofactor,RPG 人偶－Protofactor
 ui.help.figurines.animation.description,Help note describing animated RPG figurines and number-key actions.,"RPG Figurines are fully animated. Use 1, 2, 3 to activate.",RPG 人偶具有完整的動畫。使用 1、2、3 來啟動。
 game.components.rpg_kit.category,Component library kit for role-playing games.,RPG Kit,RPG 套組
 ui.table.rpg_mode.label,Table option enabling its role-playing mode.,RPG Mode,RPG 模式
@@ -1558,7 +1558,7 @@ ui.history.rewind_time.label,Control label for how far back to move in saved gam
 ui.history.rewind.confirmation,Confirmation restoring an earlier game state; {0} is the number of seconds to go back. Context: UI/UIFrontEnd.Tools.cs.,Rewind time {0} seconds?,要倒轉時間 {0} 秒嗎？
 ui.common.direction.right.label,"Right direction or alignment choice, including window docking. Context: UI/MenuLayout.cs.",Right,右
 ui.settings.vr.right_pad_down.label,VR setting assigning the lower part of the right controller pad. Context: Managers/VRSettingsCatalog.cs.,Right Pad Down,右觸控板下壓
-ui.settings.vr.right_tool_hotkeys.label,VR checkbox enabling tool hotkeys on the right controller. Context: Managers/VRSettingsCatalog.cs.,Right Tool Hotkeys,右側工具快捷鍵
+ui.settings.vr.right_tool_hotkeys.label,VR checkbox enabling tool hotkeys on the right controller. Context: Managers/VRSettingsCatalog.cs.,Right Tool Hotkeys,右側工具快速鍵
 ui.help.context_menu.object.instruction,Help instruction for opening an object's context menu with the right mouse button. Preserve the intentional line breaks.,"Right-click on an object
 for more options.","在物件上按右鍵
 可取得更多選項。"
@@ -1815,7 +1815,7 @@ ui.legacy.paper_atlas.name,Retained legacy catalog entry naming the TTS-PaperUI-
 ui.input.key.tab.label,Name of the Tab keyboard key in control hints.,Tab,Tab
 ui.legacy.sample_tab.label,Retained legacy sample-tab caption; no current runtime caller found.,Tab1,分頁 1
 ui.settings.table.title,Settings category for the tabletop's appearance.,Table,桌面
-ui.input.table.flip.action,Game control for flipping the entire table.,Table Flip,掀桌
+ui.input.table.flip.action,Game control for flipping the entire table.,Table Flip,翻桌
 ui.help.tables.description,"Help explaining built-in table sizes, player seat counts, and the Hands Zone Tool.","Tables are where you play games, just like in real life. The smallest table is the square table which sits a max of 4 players. The hexagon table seats a max of 6 players. The custom rectangle table seats 10 players and all other tables hold a max of 8 players. Seats can be customized using the ""Hands Zone Tool"".",桌子是您們玩遊戲的地方，就像現實中一樣。最小的桌子是正方形桌，最多可坐 4 位玩家；六邊形桌最多可坐 6 位玩家；自訂長方形桌可坐 10 位玩家，其他所有桌子最多可坐 8 位玩家。座位可以使用「手牌區域工具」自訂。
 ui.help.tables.link_description,Short description for table selection and its contextual help. The shared help button adds the documentation action separately.,Choose a table for your game.,為您的遊戲選擇一張桌子。
 ui.objects.tablet.name,Library name of the tabletop web-browsing tablet object.,Tablet,平板電腦
@@ -1842,7 +1842,7 @@ ui.help.global_menu.description,Help for the table's global context menu contain
 ui.help.objects.description,"Help introducing the object library's components, tables, backgrounds, and saved objects.","The Objects menu is where you can spawn different kinds of objects, including Components, Tables, Backgrounds, and Saved Objects.",物件選單可讓您生成各種物件，包括元件、桌子、背景與已儲存物件。
 ui.joints.anchor.tooltip,Joint-editor tooltip for the anchor position around which connected objects move.,The position of the anchor around which the joint's motion is constrained.,限制關節運動所圍繞的錨點位置。
 ui.custom_deck.back_image.tooltip,Custom Deck back image field help: the single image used for the backs of every card in the deck.,The card-back image for the deck.,牌堆的卡牌背面圖片。
-ui.help.backgrounds.description,Help explaining background panoramas and their lighting effects.,"Backgrounds provide the backdrop while you're playing and are the main light sources. Custom backgrounds give you different scenes, but you can only choose from the included lighting effects.",背景提供遊玩時的背景布置，也是主要的光源。自訂背景能提供不同的場景，但您只能從內建的光照效果中選擇。
+ui.help.backgrounds.description,Help explaining background panoramas and their lighting effects.,"Backgrounds provide the backdrop while you're playing and are the main light sources. Custom backgrounds give you different scenes, but you can only choose from the included lighting effects.",背景提供遊玩時的背景佈置，也是主要的光源。自訂背景能提供不同的場景，但您只能從內建的光照效果中選擇。
 ui.help.combine.description,"Legacy help explaining linking and unlinking objects with the Combine tool, including wheels and dials.","The Combine tool lets you link objects together. To unlink objects, click the original combined object and link it to nothing. The Combine tool is great for making dials, wheels, roulette tables, and even just sticking objects together.",結合工具可以將物件連結在一起。若要解除連結，請點擊原本結合的物件並將其連結到空無一物。結合工具很適合用來製作轉盤、輪子、輪盤賭桌，甚至只是把物件黏在一起。
 ui.help.components.description,Component-library help explaining click-to-spawn and drag placement.,The Components menu is where you can spawn basic objects. You can click to spawn or drag and drop.,元件選單可讓您生成基本物件。您可以點擊生成，或是拖放。
 ui.settings.network_access.mod_changed.error,Error when the loaded mod changed while choosing a network permission scope.,The current mod changed. Reopen Add permission to choose its scope.,目前的模組已變更。請重新開啟「新增權限」以選擇其範圍。
@@ -1965,9 +1965,9 @@ ui.settings.vr.always_tooltips.label,VR preference keeping controller tooltips v
 ui.settings.vr.initial_tooltip_duration.label,VR setting for how long initial controller tooltips remain visible.,Tooltips Initial Duration,提示說明初始顯示時間
 ui.camera.mode.top_down.option,Camera-mode option viewing the table directly from above.,Top Down,俯視
 ui.custom_object.top_image.label,Custom object field for the image displayed on its top surface.,Top Image,頂部圖片
-ui.settings.interface.top_menu.label,Interface visibility preference for the toolbar at the top of the screen.,Top Bar,頂端列
+ui.settings.interface.top_menu.label,Interface visibility preference for the toolbar at the top of the screen.,Top Bar,上方工具列
 ui.input.device.touch.label,Input-device/scheme name for touchscreen control.,Touch,觸控
-ui.tutorial.object_zoom.vr.instruction,Legacy VR object-inspection instruction; preserve the <Pad Down> control token.,Touch <Pad Down> on a controller while hovering over an object (with either controller).,游標停在物件上時，在控制器上觸碰 <Pad Down>（任一控制器皆可）。
+ui.tutorial.object_zoom.vr.instruction,Legacy VR object-inspection instruction; preserve the <Pad Down> control token.,Touch <Pad Down> on a controller while hovering over an object (with either controller).,游標停在物件上時，按下控制器的 <Pad Down>（任一控制器皆可）。
 ui.games.genre.trading_card.label,Game genre tag for trading card games.,Trading Card Games,集換式卡牌遊戲
 ui.jigsaw.style.traditional.option,Jigsaw style choice with conventional interlocking puzzle pieces.,Traditional,傳統
 ui.tools.transform_space.label,Gizmo setting choosing local object axes or global world axes.,Transform Space,變換空間
@@ -1994,7 +1994,7 @@ ui.tutorial.controls_help.instruction,Tutorial instruction; {0} opens Help to re
 ui.tutorial.controls_help.alternate_instruction,"Tutorial instruction; {0} opens Help directly, {1} opens the pause menu containing Help.","Open Help {0}, or choose Help from the pause menu {1}. Close Help to continue.",開啟說明 {0}，或從暫停選單 {1} 選擇說明。關閉說明以繼續。
 ui.tutorial.roll_die.instruction,Tutorial instruction; {0} rolls the single die under the pointer; shaking also rolls it.,"Move your pointer over the die and roll {0} it, or pick it up and shake it.",將指標移到骰子上並擲出 {0}，或拿起骰子搖晃。
 ui.tutorial.complete.instruction,Tutorial completion message inviting further practice or return to the main menu.,"You're ready to play! Keep experimenting here, or return to the main menu.",您已準備好開始遊玩了！可以繼續在這裡嘗試，或返回主選單。
-ui.tutorial.flip_table.instruction,Tutorial instruction to activate the highlighted table-flip button on the top toolbar.,Flip the table using the highlighted button on the Top Bar.,使用頂端列上標示的按鈕掀桌。
+ui.tutorial.flip_table.instruction,Tutorial instruction to activate the highlighted table-flip button on the top toolbar.,Flip the table using the highlighted button on the Top Bar.,使用上方工具列上標示的按鈕翻桌。
 ui.tutorial.hand.instruction,"Tutorial instruction; {0} drops a card into the white player's private card area, called a hand.",Drop {0} a single card above the white player name to put it in your hand. Other players cannot see cards in your hand.,放下 {0} 單張卡牌到白色玩家名稱上方，即可放入您的手牌。其他玩家看不到您手牌中的卡牌。
 ui.tutorial.pause_help.instruction,"Tutorial instruction; {0} opens the pause menu, from which the player selects Help.","Open the pause menu {0}, choose Help, then close Help to return here.",開啟暫停選單 {0}，選擇說明，然後關閉說明以回到這裡。
 ui.tutorial.pickup.instruction,First tutorial instruction; {0} picks up the card in the center of the table.,Pick up {0} the card in the middle of the table.,拿起 {0} 桌子中央的卡牌。
@@ -2113,7 +2113,7 @@ ui.custom_tablet.website_url.label,Tablet/browser URL field for the website to d
 ui.tutorial.welcome.heading,Greeting at the start of the introductory tutorial.,Welcome to the tutorial!,歡迎來到教學！
 ui.objects.figurine.werewolf.name,Library name of a fantasy werewolf miniature.,Werewolf,狼人
 ui.camera.spectator_restriction.description,Camera help comparing the player's full view with a grey spectator's restricted view.,Unrestricted shows your view. Restricted shows the view a grey spectator would see.,「不受限制」會顯示您的視角，「受限制」則會顯示灰色觀戰者所能看到的視角。
-ui.object.toggles.auto_raise.tooltip,Object toggle tooltip explaining automatic lifting above obstacles and ignored held-object collisions.,"While held, the object automatically rises above obstacles and ignores collisions.",拿著時，物件會自動升高越過障礙物，並忽略碰撞。
+ui.object.toggles.auto_raise.tooltip,Object toggle tooltip explaining automatic lifting above obstacles and ignored held-object collisions.,"While held, the object automatically rises above obstacles and ignores collisions.",拿著時，物件會自動昇高越過障礙物，並忽略碰撞。
 ui.help.object_tilt.description,Held-object help for rotating around an alternate axis using the appropriate modifier and rotation controls. Do not hard-code a platform modifier.,"While holding an object, use the alternate-axis modifier with the rotation controls to rotate along the other axis. You can also combine it with the mouse scroll wheel.",拿著物件時，搭配旋轉操作使用另一軸向修飾鍵，即可沿著另一個軸向旋轉。您也可以搭配滑鼠滾輪使用。
 ui.settings.other.objects.hover_highlight.tooltip,Object-hover setting tooltip for highlighting the object under the pointer.,Highlight objects when you hover over them?,滑鼠游標停留在物件上時，要醒目提示它們嗎？
 ui.object.toggles.tooltip.tooltip,"Object toggle tooltip controlling its hovered name, description, and icon display.","Show tooltips for this object when hovered (Name, Description, Icon).",游標停留在此物件上時，顯示它的提示說明（名稱、描述、圖示）。
@@ -2315,7 +2315,7 @@ ui.players.start_turns,Player dropdown action: enable turn-taking and give the f
 ui.players.stop_turns,"Player dropdown action: disable turn-taking for the whole table, returning to free play. Short action label.",Stop Turns,停止回合
 ui.object_menu.deal.seated,"Short Deal radial-menu label on the grey swatch. Deals cards to all players occupying a seat, excluding empty hands. Prefer a compact label meaning seated players or occupied seats.",Seated,已入座
 ui.object_menu.deal.you,Short Deal wheel label identifying your own seat; other occupied seats show player names. Keep very short.,You,您
-ui.action.disabled.admin,Tooltip explaining why a disabled built-in action cannot run. Requires the host or a promoted player. Host means the session owner; promoted players have elevated permissions; object locks prevent movement.,Requires the host or a promoted player.,需要房主或已升為管理員的玩家。
+ui.action.disabled.admin,Tooltip explaining why a disabled built-in action cannot run. Requires the host or a promoted player. Host means the session owner; promoted players have elevated permissions; object locks prevent movement.,Requires the host or a promoted player.,需要房主或已陞為管理員的玩家。
 ui.action.disabled.host,Tooltip explaining why a disabled built-in action cannot run. Only the host can do this. Host means the session owner; promoted players have elevated permissions; object locks prevent movement.,Only the host can do this.,只有房主可以這麼做。
 ui.action.disabled.permission,Tooltip explaining why a disabled built-in action cannot run. You do not have permission to do this. Host means the session owner; promoted players have elevated permissions; object locks prevent movement.,You do not have permission to do this.,您沒有權限這麼做。
 ui.action.disabled.locked,Tooltip explaining why a disabled built-in action cannot run. Unlock the object first. Host means the session owner; promoted players have elevated permissions; object locks prevent movement.,Unlock the object first.,請先解鎖物件。
@@ -2333,7 +2333,7 @@ ui.games.classic.jigsaw.name,Built-in game/library title for assembling a jigsaw
 ui.jigsaw.style.honeycomb,"Custom Jigsaw Style dropdown option. A puzzle made of flat-topped hexagonal interlocking pieces, like a honeycomb.",Honeycomb,蜂巢
 ui.jigsaw.show_solution.tooltip,Tooltip for Show Solution in jigsaw box menus and the jigsaw dialog. Does not solve or move pieces.,Displays the completed jigsaw picture on the board.,在遊戲板上顯示完成後的拼圖圖片。
 ui.settings.graphics.render_scale.label,Graphics setting label. Percentage of native rendering width and height; numeric slider from 50 to 200 percent.,Render Scale (%),渲染比例（%）
-ui.settings.graphics.render_scale.tooltip,"Graphics setting tooltip. 100 percent is native resolution; scaling above 100 supersamples, below 100 reduces GPU work. Keep GPU as the standard abbreviation.",100% is native resolution. Lower values reduce GPU load; higher values improve image quality at a higher GPU cost.,100% 為原生解析度。數值較低會減輕 GPU 負擔；數值較高能提升畫質，但會增加 GPU 負擔。
+ui.settings.graphics.render_scale.tooltip,"Graphics setting tooltip. 100 percent is native resolution; scaling above 100 supersamples, below 100 reduces GPU work. Keep GPU as the standard abbreviation.",100% is native resolution. Lower values reduce GPU load; higher values improve image quality at a higher GPU cost.,100% 為原生解析度。數值較低會減輕 GPU 負擔；數值較高能提昇畫質，但會增加 GPU 負擔。
 ui.object.type.rpg_figurine,Short object-type label in the right-click menu for an unnamed animated role-playing figurine. Do not translate object tags or player-authored names.,RPG Figurine,RPG 人偶
 ui.object.type.go_piece,Short object-type label in the right-click menu for an unnamed piece from the board game Go.,Go Piece,圍棋棋子
 ui.settings.blocked.add,Blocked players settings: button and dialog title for adding a player to the local block list by name and Steam ID.,Add Block,新增封鎖
@@ -2480,7 +2480,7 @@ ui.settings.other.autosave_interval.help,Help tooltip for the autosave_interval 
 ui.settings.other.autosave_slots.help,Help tooltip for the autosave_slots setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,The number of auto save slots. If set to 0 then auto save is disabled.,自動存檔欄位的數量。設為 0 則停用自動存檔。
 ui.settings.other.autosave_games_window_count.help,Help tooltip for the autosave_games_window_count setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,The number of auto save files that can appear on the front page of the Games window. (They will all appear when you go into the Save & Load section),遊戲視窗首頁上可顯示的自動存檔數量。（進入「儲存與載入」區塊時會全部顯示）
 ui.settings.other.autosave_log.help,Help tooltip for the autosave_log setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,If ON then when an auto save happens it will be logged in the system console.,開啟時，發生自動存檔時會記錄在系統主控台中。
-ui.settings.other.console_hotkey_lock.help,Help tooltip for the console_hotkey_lock setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON disables typing of the System Console keyboard shortcut; it will then *always* toggle the System Console,開啟時，會停用輸入系統主控台快捷鍵；此時該按鍵將*一律*切換系統主控台。
+ui.settings.other.console_hotkey_lock.help,Help tooltip for the console_hotkey_lock setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON disables typing of the System Console keyboard shortcut; it will then *always* toggle the System Console,開啟時，會停用輸入系統主控台快速鍵；此時該按鍵將*一律*切換系統主控台。
 ui.settings.other.timestamp_system.help,Help tooltip for the timestamp_system setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON timestamps will be displayed for SYSTEM messages.,開啟時，系統訊息會顯示時間戳記。
 ui.settings.other.timestamp_game.help,Help tooltip for the timestamp_game setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON timestamps will be displayed for GAME chat messages.,開啟時，遊戲聊天訊息會顯示時間戳記。
 ui.settings.other.timestamp_team.help,Help tooltip for the timestamp_team setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON timestamps will be displayed for TEAM chat messages.,開啟時，隊伍聊天訊息會顯示時間戳記。
@@ -2503,13 +2503,13 @@ ui.settings.other.double_click_container_grab.help,Help tooltip for the double_c
 ui.settings.other.card_is_a_deck_for_hotkeys.help,Help tooltip for the card_is_a_deck_for_hotkeys setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing a number on a card will draw it.  When OFF card will be treated like any other component (changing rotation value / state / etc.).,開啟時，在卡牌上按數字會抽出該數量。關閉時，卡牌會被視為與其他元件相同（變更旋轉值／狀態等）。
 ui.settings.other.hand_component_hotkey_draw.help,Help tooltip for the hand_component_hotkey_draw setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing a number on a component which can be held in hand will draw it.,開啟時，在可放入手牌的元件上按數字會抽出該數量。
 ui.settings.other.keyboard_single_digit_by_default.help,Help tooltip for the keyboard_single_digit_by_default setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,"When ON typing numbers on components will trigger the relevant action on the first digit typed, unless prefixed by a '0'",開啟時，在元件上輸入數字會在輸入第一個數字時觸發相關動作，除非以「0」作為開頭。
-ui.settings.other.negative_typed_numbers.help,Help tooltip for the negative_typed_numbers setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing `Minus` before typing a number on component will enter a negative number.  Remember to unbind the `Minus` key from Scale Down!,開啟時，在元件上輸入數字之前按下 `Minus` 會輸入負數。請記得將 `Minus` 鍵從「縮小」中解除配置！
+ui.settings.other.negative_typed_numbers.help,Help tooltip for the negative_typed_numbers setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing `Minus` before typing a number on component will enter a negative number.  Remember to unbind the `Minus` key from Scale Down!,開啟時，在元件上輸入數字之前按下 <-> 會輸入負數。請記得將 <-> 鍵從「縮小」中解除配置！
 ui.settings.other.component_hotkey_state_change.help,Help tooltip for the component_hotkey_state_change setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON pressing a number on a component which has multiple states will select the state.,開啟時，在具有多個狀態的元件上按數字會選擇該狀態。
 ui.settings.other.zoom_follow_pointer.help,Help tooltip for the zoom_follow_pointer setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON the zoom display will appear at the pointer location. When OFF it will appear at zoom_position.,開啟時，縮放顯示會出現在指標位置。關閉時，則會出現在 zoom_position。
 ui.settings.other.zoom_always.help,Help tooltip for the zoom_always setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON (and when zoom_follows_pointer is OFF) the zoom display will always be displayed.,開啟時（且 zoom_follows_pointer 為關閉），縮放顯示將一律顯示。
 ui.settings.other.magnify_zoom_size.help,Help tooltip for the magnify_zoom_size setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,Size of the magnify zoom based on the screen percent of the resolution height.,放大縮放的大小，依解析度高度的螢幕百分比計算。
 ui.settings.other.component_tooltip_delay.help,"Help for Detailed Tooltip Delay in seconds (0–10, default 1.2). Elapsed hover or navigation focus time, including time spent showing a short name.","Seconds before object descriptions or help for tools, settings, and controls appear. The timer starts when you hover or focus.",物件說明，或工具、設定與控制項的提示出現前的等待秒數。計時從游標停留或取得焦點時開始。
-ui.settings.other.ui_tooltip_delay.help,"Help for Basic Tooltip Delay in seconds (0–1, default 0.2). Short names include icon-only toolbar buttons. Shortcuts are displayed bindings. Action hints describe available actions.","Seconds before short names, shortcuts, and action hints appear.",簡短名稱、快捷鍵與動作提示出現前的等待秒數。
+ui.settings.other.ui_tooltip_delay.help,"Help for Basic Tooltip Delay in seconds (0–1, default 0.2). Short names include icon-only toolbar buttons. Shortcuts are displayed bindings. Action hints describe available actions.","Seconds before short names, shortcuts, and action hints appear.",簡短名稱、快速鍵與動作提示出現前的等待秒數。
 ui.settings.other.ui_toast_duration.help,Help tooltip for the ui_toast_duration setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,"Sets how long toasts (for instance, the Discord join request) remain on screen before timing out.",設定通知（例如 Discord 加入請求）在逾時消失前停留在畫面上的時間。
 ui.settings.other.ui_container_enter_indicator.help,Help tooltip for the ui_container_enter_indicator setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON an icon will be briefly displayed over a container when a player drops another object into it.,開啟時，玩家將其他物件放入容器時，容器上方會短暫顯示圖示。
 ui.settings.other.ui_grid_highlight_when_editing.help,Help tooltip for the ui_grid_highlight_when_editing setting in Settings > Misc. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When enabled the grid will be drawn over the top of components while the Grid options are open.,啟用時，開啟格線選項期間，格線會繪製在元件上方。
@@ -2556,8 +2556,8 @@ ui.settings.vr.laser_dot_size.help,Help tooltip for the vr_laser_dot_size settin
 ui.settings.vr.laser_activation_threshold.help,Help tooltip for the vr_laser_activation_threshold setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When laser activation is bound to an analog input it obeys this threshold.,當雷射啟動被配置到類比輸入時，會遵循此閾值。
 ui.settings.vr.interface_click_threshold.help,Help tooltip for the vr_interface_click_threshold setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When interface click is bound to an analog input it obeys this threshold.,當介面點擊被配置到類比輸入時，會遵循此閾值。
 ui.settings.vr.hover_tooltips.help,Help tooltip for the vr_hover_tooltips setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON tooltips displayed when hovering over UI items will be displayed above the touchpad icons.,開啟時，游標停在 UI 項目上顯示的提示說明，會顯示在觸控板圖示上方。
-ui.settings.vr.left_controller_bind_tool_hotkeys.help,Help tooltip for the vr_left_controller_bind_tool_hotkeys setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON the left controller's default tool selection hotkeys will be bound to its pad.,開啟時，左側控制器的預設工具選擇快捷鍵會配置到其觸控板上。
-ui.settings.vr.right_controller_bind_tool_hotkeys.help,Help tooltip for the vr_right_controller_bind_tool_hotkeys setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON the right controller's default tool selection hotkeys will be bound to its pad.,開啟時，右側控制器的預設工具選擇快捷鍵會配置到其觸控板上。
+ui.settings.vr.left_controller_bind_tool_hotkeys.help,Help tooltip for the vr_left_controller_bind_tool_hotkeys setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON the left controller's default tool selection hotkeys will be bound to its pad.,開啟時，左側控制器的預設工具選擇快速鍵會配置到其觸控板上。
+ui.settings.vr.right_controller_bind_tool_hotkeys.help,Help tooltip for the vr_right_controller_bind_tool_hotkeys setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,When ON the right controller's default tool selection hotkeys will be bound to its pad.,開啟時，右側控制器的預設工具選擇快速鍵會配置到其觸控板上。
 ui.settings.vr.interface_repeat_duration.help,Help tooltip for the vr_interface_repeat_duration setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,Sets how long you have to hold a button for it to repeat a repeatable action.,設定按住按鈕多久後，會重複執行可重複的動作。
 ui.settings.vr.mode_icon_colored.help,Help tooltip for the vr_mode_icon_colored setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,If ON then the icon showing the current tool mode will be colored instead of black.,開啟時，顯示目前工具模式的圖示會是彩色，而非黑色。
 ui.settings.vr.thumbstick_icons_constant.help,Help tooltip for the vr_thumbstick_icons_constant setting in Settings > VR. Describe the actual effect of this local preference. Hand means the card area; component means a tabletop object. Preserve any command identifiers and control tokens.,If ON then VR thumbstick icons are always displayed.,開啟時，VR 搖桿圖示一律顯示。
@@ -2579,7 +2579,7 @@ ui.settings.other.deck_can_spread_facedown.label,"Short setting label in Setting
 ui.settings.other.container_logging.label,Miscellaneous settings label. Controls a brief player-colored icon above a deck or bag when a player reorders its searched contents; no chat message. The container_logging command keeps its existing identity.,Container Activity,容器活動提示
 ui.settings.other.group_into_bag_first.label,"Short setting label in Settings > Misc. When ON the group action will prioritize putting everything into a bag, if a single bag is present in the objects.",Group Into Bag First,優先放入袋子
 ui.settings.other.keyboard_single_digit_by_default.label,"Short setting label in Settings > Misc. When ON typing numbers on components will trigger the relevant action on the first digit typed, unless prefixed by a '0'",Single-Digit Number Entry,單一數字輸入
-ui.settings.other.component_hotkey_state_change.label,Short setting label in Settings > Misc. When ON pressing a number on a component which has multiple states will select the state.,Component Hotkey State Change,元件快捷鍵狀態切換
+ui.settings.other.component_hotkey_state_change.label,Short setting label in Settings > Misc. When ON pressing a number on a component which has multiple states will select the state.,Component Hotkey State Change,元件快速鍵狀態切換
 ui.settings.other.magnify_zoom_size.label,Short setting label in Settings > Misc. Size of the magnify zoom based on the screen percent of the resolution height.,Magnify Zoom Size,放大縮放大小
 ui.settings.other.ui_toast_duration.label,"Short setting label in Settings > Misc. Sets how long toasts (for instance, the Discord join request) remain on screen before timing out.",Notification Duration,通知持續時間
 ui.settings.other.ui_container_enter_indicator.label,Short setting label in Settings > Misc. When ON an icon will be briefly displayed over a container when a player drops another object into it.,Show Container-Enter Indicator,顯示進入容器指示
@@ -2656,17 +2656,17 @@ ui.feedback.golden_reward.error,"Built-in player notification from NetPhysObject
 ui.feedback.no_team.error,"Built-in player notification from Managers/Chat.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You are not on a Team.,您不在任何隊伍中。
 ui.feedback.blindfold_on_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have put on a blindfold and can no longer see blindfold messages for other players.,您已戴上矇眼，無法再看到其他玩家的矇眼訊息。
 ui.feedback.blindfold_off_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have taken off a blindfold and can now see other players' blindfold messages.,您已取下矇眼，現在可以看到其他玩家的矇眼訊息。
-ui.feedback.promoted_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have been promoted.,您已被升為管理員。
+ui.feedback.promoted_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have been promoted.,您已被陞為管理員。
 ui.feedback.demoted_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have been demoted.,您的管理員身分已被取消。
 ui.feedback.muted_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have been muted.,您已被靜音。
 ui.feedback.unmuted_self.status,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You have been unmuted.,您已被取消靜音。
-ui.feedback.promote_self.error,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You cannot promote yourself.,您無法將自己升為管理員。
+ui.feedback.promote_self.error,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You cannot promote yourself.,您無法將自己陞為管理員。
 ui.feedback.mute_self.error,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.",You cannot mute yourself.,您無法將自己靜音。
 ui.feedback.kick_self.error,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.","Why are you trying to kick yourself, silly?",您為什麼要踢自己啦，笨蛋？
 ui.feedback.ban_self.error,"Built-in player notification from Player/PlayerManager.cs. Translate the complete message. Format arguments are player names, paths, object names or numeric slots and must remain intact.","Why are you trying to ban yourself, silly?",您為什麼要禁止自己加入啦，笨蛋？
 ui.feedback.blindfold_on.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has put on a blindfold and cannot see anything.,{0} 戴上了矇眼，什麼都看不到。
 ui.feedback.blindfold_off.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has taken off their blindfold and can see everything.,{0} 取下了矇眼，可以看到一切。
-ui.feedback.promoted.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has been promoted.,{0} 已被升為管理員。
+ui.feedback.promoted.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has been promoted.,{0} 已被陞為管理員。
 ui.feedback.demoted.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has been demoted.,{0} 的管理員身分已被取消。
 ui.feedback.muted.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has been muted.,{0} 已被靜音。
 ui.feedback.unmuted.status,Built-in player notification from Player/PlayerManager.cs. Translate the complete message. {0} is the player name. Keep supplied names and technical details unchanged; arguments may move for grammar.,{0} has been unmuted.,{0} 已被取消靜音。
@@ -2834,7 +2834,7 @@ ui.feedback.fast_forward.status,Multiplayer game-chat status while the host rest
 ui.feedback.rewind.status,Multiplayer game-chat status while the host restores an older rewind snapshot of the table.,Rewinding time...,正在倒轉時間…
 ui.feedback.bag_reordered.status,Multiplayer game-chat notice after a player reorders the contents of a bag through Search. {0} is the player-authored name and {1} is the bag object GUID. Keep both arguments literal.,{0} has changed the order of items in the bag ({1}).,{0} 變更了袋子內物品的順序（{1}）。
 ui.feedback.deck_reordered.status,Multiplayer game-chat notice after a player reorders cards in a deck through Search. {0} is the player-authored name and {1} is the deck object GUID. Keep both arguments literal.,{0} has changed the order of cards in the deck ({1}).,{0} 變更了牌堆內卡牌的順序（{1}）。
-ui.feedback.table_flip_failed.status,Humorous multiplayer game-chat notice when table flipping is not allowed. {0} is the player-authored name and {1} is the host-generated pretend die roll. Keep 1d20 dice notation and arguments literal.,{0} tries to flip the table but is too weak! (Strength check failed 1d20 = {1}),{0} 想要掀桌，但力氣太小了！（力量檢定失敗 1d20 = {1}）
+ui.feedback.table_flip_failed.status,Humorous multiplayer game-chat notice when table flipping is not allowed. {0} is the player-authored name and {1} is the host-generated pretend die roll. Keep 1d20 dice notation and arguments literal.,{0} tries to flip the table but is too weak! (Strength check failed 1d20 = {1}),{0} 想要翻桌，但力氣太小了！（力量檢定失敗 1d20 = {1}）
 ui.feedback.table_flip_passed.status,Humorous multiplayer game-chat notice when a player flips the table. {0} is the player-authored name. Keep 1d20 dice notation and the value 20 literal.,{0} has flipped the table in a rage! (Strength check passed 1d20 = 20),{0} 憤怒地掀翻了桌子！（力量檢定成功 1d20 = 20）
 ui.tools.text.pin_color.tooltip,Tooltip for the toggleable Pin icon beside Text tool color. While enabled new text uses this color for the current session; disabled uses player color.,Keep using this color.,繼續使用這個顏色。
 ui.settings.other.automation_api.label,Settings > Misc > Tools checkbox label. Allows local AI assistants to connect; does not grant multiplayer permissions. Keep concise.,AI Assistant Access,AI 助理存取
@@ -2993,7 +2993,7 @@ ui.server_browser.leave_to_join.action,Server Browser confirmation button that e
 ui.server_browser.dedicated_join_in_game.message,Server Browser message when the player selects a dedicated server while already in a game; explains why nothing joined and what to do instead. Dedicated server: a separate always-running game server with no local human host. Two short sentences.,Dedicated servers can only be joined from the main menu. Leave this game first.,專用伺服器只能從主選單加入。請先離開此遊戲。
 ui.table.flip.drag_hint,"Flip-mode hint, shown after pressing the toolbar's Flip button: the player grabs the table with the pointer, drags and lets go to overturn it. Playful exclamation.",Grab the table and fling it!,抓住桌子，用力甩出去！
 ui.common.mode.cancel_hint,"Second line of a special mode's hint at the top of the table (flipping the table, the color picker's eyedropper): how to leave it. {0} is the Escape key and {1} the right mouse button, both drawn as key icons; keep both placeholders. Cancelling leaves the mode without acting.",{0} or {1} to cancel,按 {0} 或 {1} 取消
-ui.table.flip.release,Shown beside the pointer once the drag in flip mode is strong enough: releasing the mouse button now flips the table. Short exclamation.,Let go to flip!,放開即可掀桌！
+ui.table.flip.release,Shown beside the pointer once the drag in flip mode is strong enough: releasing the mouse button now flips the table. Short exclamation.,Let go to flip!,放開即可翻桌！
 ui.table.flip.pull_harder,Shown in flip mode when the player lets go of the table too gently to flip it; it springs back. Short playful exclamation.,Pull harder!,再用力拉！
 ui.table.place.hint,"Hint shown while placing objects (a clone, a paste or an object from the library): each click places one where the pointer is, and dragging places a row of them. Keep short.","Click to place, drag to place more",點擊以放置，拖曳可放置更多
 ui.table.place.done_hint,"Second line of the placing hint: how to finish placing. {0} is the Escape key and {1} the right mouse button, both drawn as key icons; keep both placeholders. Finishing keeps everything already placed.",{0} or {1} to finish,按 {0} 或 {1} 完成
@@ -3244,7 +3244,7 @@ ui.help.advanced.label,"Keyboard and mouse Help view selector. Advanced shows th
 ui.help.stick_click.format,"Controller Help caption for clicking an analog stick rather than moving it. {0} is the localized action, such as Ping Location or Reset View. Keep short.",{0} (click),{0}（點擊）
 ui.help.controls.raise.description,Help and Controls tooltip for raising held tabletop objects; modifier changes raising into picking up one additional object.,Hold to raise held objects. Use the alternate modifier to pick up another object.,按住以抬高手上的物件。使用替代修飾鍵可拿起另一個物件。
 ui.help.controls.lower.description,Help and Controls tooltip: hold the input to lower held tabletop objects. Contextual drop shortcuts are listed separately from their actual binding.,Hold to lower held objects.,按住以放低手上的物件。
-ui.help.controls.modifier.description,"Help and Controls tooltip for the alternate modifier; it changes other controls while held, with actual chords listed below.",Hold with another control to use its alternate action. The available shortcuts are listed below.,搭配另一個控制按住，即可使用其替代動作。可用的快捷鍵列在下方。
+ui.help.controls.modifier.description,"Help and Controls tooltip for the alternate modifier; it changes other controls while held, with actual chords listed below.",Hold with another control to use its alternate action. The available shortcuts are listed below.,搭配另一個控制按住，即可使用其替代動作。可用的快速鍵列在下方。
 ui.help.objects.number.label,"Short Help row title: typing a number over a deck draws that many cards, or over dice sets the displayed value. Binding is 0–9.",Draw Cards / Set Dice,抽牌／設定骰子
 ui.help.controls.global_context.description,"Help and Controls tooltip for the keyboard/mouse contextual action over empty space; actual binding is shown separately, so do not name a physical mouse button.",Use over empty space to open global actions.,在空白處使用可開啟全域動作。
 ui.modding.world.tags.title,"Window title and Search destination under Modding > World for managing tags on objects, zones and snap points; distinct from game metadata tags.",Object Tags,物件標籤
@@ -3453,7 +3453,7 @@ ui.authoring.field_row,"Visual UI editor component: one labeled horizontal form 
 ui.authoring.icon_only,Visual UI editor button option: show only the icon in a compact square button. Preserve the caption as its tooltip and accessible description.,Icon Only,僅圖示
 ui.mods.disable,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Disable UI Mods,停用 UI 模組
 ui.mods.enable,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Enable UI Mods,啟用 UI 模組
-ui.mods.recovery_hint,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Disable UI Mods · Ctrl+Shift+F12,停用 UI 模組・Ctrl+Shift+F12
+ui.mods.recovery_hint,Protected local UI-mod recovery button. UI means user interface; mods are player modifications. The shortcut disables all mod UI locally and leaves source/data intact.,Disable UI Mods · Ctrl+Shift+F12,停用 UI 模組・Ctrl + Shift + F12
 ui.authoring.built_in_styles,Player UI editor: a style-only skin for the game menus. Use Style installs the current skin locally; it does not replace menu layouts or re-enable disabled mods.,Built-In UI Styles,內建 UI 樣式
 ui.authoring.use_style,Player UI editor: a style-only skin for the game menus. Use Style installs the current skin locally; it does not replace menu layouts or re-enable disabled mods.,Use Style,使用樣式
 ui.authoring.data,"Custom UI visual editor tab for declaring values, actions and collections.",Data,資料
@@ -3574,7 +3574,7 @@ ui.authoring.use_object,World object picker primary button: confirms the selecte
 ui.authoring.global_ui,World menu button: opens the global Lua owner’s screen UI in UI Builder.,Global UI,全域 UI
 ui.authoring.refresh_attachment,UI Builder advanced button: rereads the attachment revision and placement from the selected target after an external change.,Reload Target,重新載入目標
 ui.authoring.manage_ui,UI Builder toolbar tab and heading: manage the UI attached to Global or game objects.,Attached UI,已附加的 UI
-ui.authoring.shortcuts,Styles breadcrumb: the main menu group of utility shortcut buttons.,Shortcuts,快捷鍵
+ui.authoring.shortcuts,Styles breadcrumb: the main menu group of utility shortcut buttons.,Shortcuts,快速鍵
 ui.authoring.main_actions,"Styles breadcrumb: the main menu group of primary launch buttons, such as Singleplayer and Multiplayer.",Main Actions,主要動作
 ui.authoring.destination,"UI Builder label: the Global or object owner receiving this custom UI, not a network address.",Destination,目的地
 ui.authoring.add_scripting,Object and Global action opening the Lua editor for an owner without a script. Use natural local grammar for an action followed by its target.,Add Script,新增腳本
@@ -4049,7 +4049,7 @@ ui.settings.language.view_workshop.action,Settings > Language. Opens this transl
 ui.settings.language.show_folder.action,Settings > Language. Opens the folder containing the selected local CSV in the operating system file browser.,Show Folder,顯示資料夾
 ui.settings.language.reload.action,"Settings > Language. Validates the CSV again, selects it and refreshes the UI; failure preserves the current working text.",Reload and Preview,重新載入並預覽
 ui.server_browser.visible_count.status,Server browser footer. {0} is the number of servers after filtering; {1} is the total discovered. Use a neutral count label.,Servers: {0} / {1},伺服器：{0}／{1}
-ui.players.promote.confirmation,"Player menu confirmation. {0} is the player name. Promote grants the promoted-player role, not host ownership.",Promote {0}?,要將 {0} 升為管理員嗎？
+ui.players.promote.confirmation,"Player menu confirmation. {0} is the player name. Promote grants the promoted-player role, not host ownership.",Promote {0}?,要將 {0} 陞為管理員嗎？
 ui.players.demote.confirmation,Player menu confirmation. {0} is the player name. Demote removes the promoted-player role.,Demote {0}?,要取消 {0} 的管理員身分嗎？
 ui.players.kick.confirmation,Player menu confirmation. {0} is the player name. Kick removes the player from the current server.,Kick {0}?,要踢出 {0} 嗎？
 ui.players.ban.confirmation,Player menu confirmation. {0} is the player name. Ban removes the player and prevents rejoining this host.,Ban {0}?,要禁止 {0} 加入嗎？
@@ -4391,7 +4391,7 @@ ui.custom.object.particle.emission_help,Particle inspector help: Emit a burst ea
 ui.custom.object.particle.fade_help,"Particle inspector help: Fraction of lifetime used for fading, from 0 to 1.","Fraction of lifetime used for fading, from 0 to 1.",用於淡入淡出的生命週期比例，範圍 0 到 1。
 ui.custom.object.particle.glow_help,Particle inspector help: Blend light additively for fire and sparks.,Blend light additively for fire and sparks.,以疊加方式混合光線，適用於火焰與火花。
 ui.custom.object.particle.shape_help,Particle inspector help: Radius or half-width in inches; cone spread in degrees.,Radius or half-width in inches; cone spread in degrees.,半徑或半寬（英吋）；錐形擴散角度（度）。
-ui.custom.object.particle.motion_help,Particle inspector help: Gravity multiplier; negative rises. World Space leaves particles behind.,Gravity multiplier; negative rises. World Space leaves particles behind.,重力倍率；負值則上升。「世界空間」會讓粒子留在原地。
+ui.custom.object.particle.motion_help,Particle inspector help: Gravity multiplier; negative rises. World Space leaves particles behind.,Gravity multiplier; negative rises. World Space leaves particles behind.,重力倍率；負值則上昇。「世界空間」會讓粒子留在原地。
 ui.custom.object.particle.variation_help,"Particle inspector help: Random reduction of size, speed and lifetime, from 0 to 1.","Random reduction of size, speed and lifetime, from 0 to 1.",隨機縮減大小、速度與生命週期，範圍 0 到 1。
 ui.custom.object.particle.default_image,Particle inspector: Default Image,Default Image,預設圖片
 ui.custom.object.particle.upward,Particle inspector: Emit Upward,Emit Upward,向上發射
@@ -4514,7 +4514,7 @@ ui.decals.saved.empty.help,"Decals menu: empty-state help on the Saved tab, abov
 ui.decals.saved_decals.add.option,"Checkbox in the Add Decal and Edit decal forms. Checked, the decal is also kept in the player's Saved Decals (offered in every game); unchecking it while editing removes the decal from Saved Decals. Short option label.",Add to Saved Decals,加入已儲存貼花
 ui.decals.saved_decals.add.option.tooltip,Tooltip for the Add to Saved Decals checkbox in the Add Decal and Edit decal forms.,"Also keep this decal in Saved Decals, so you can use it in any game.",同時將此貼花保留在已儲存貼花中，讓您在任何遊戲中都能使用。
 ui.tools.snap_point.delete.action,Deletes the individual snap point whose tags are being edited.,Delete Snap Point,刪除吸附點
-ui.game_options.game_keys.empty.help,Shown in Game Options when the current game defines no custom keyboard actions.,Game Keys are shortcuts provided by a game’s scripts. This game hasn’t defined any.,遊戲按鍵是由遊戲腳本提供的快捷鍵。此遊戲尚未定義任何按鍵。
+ui.game_options.game_keys.empty.help,Shown in Game Options when the current game defines no custom keyboard actions.,Game Keys are shortcuts provided by a game’s scripts. This game hasn’t defined any.,遊戲按鍵是由遊戲腳本提供的快速鍵。此遊戲尚未定義任何按鍵。
 ui.objects.request_spawn.action,Objects library action to configure and place a copy for host approval.,Request Spawn,請求生成
 ui.objects.request_spawn.pending,Confirmation after choosing a placement.,Spawn request sent. Waiting for the host.,已送出生成請求。正在等待房主。
 ui.objects.request_spawn.summary,"Permissions inbox. Player, object name, root piece count.",{0} requested {1} ({2} pieces). Scripts and scripted UI are removed.,{0} 請求了 {1}（{2} 個）。腳本與腳本 UI 會被移除。
@@ -4875,7 +4875,7 @@ ui.objects.sheet_builder.image_size,Sheet Builder: line in a card's hover help g
 ui.settings.interface.customize.label,Button on the Pro Mode row that shows or hides five interface layout settings.,Customize,自訂
 ui.settings.interface.automatic.label,Default choice for each interface layout setting. It follows the Pro Mode checkbox.,Automatic,自動
 ui.settings.interface.automatic.tooltip,Help for the Automatic option in each interface layout dropdown.,Follow the Pro Mode setting.,跟隨專業模式設定。
-ui.settings.interface.top_bar.tooltip,Help for the Top Bar layout setting. Visibility has its own control.,Choose how commands appear on the Top Bar.,選擇指令在頂端列上的顯示方式。
+ui.settings.interface.top_bar.tooltip,Help for the Top Bar layout setting. Visibility has its own control.,Choose how commands appear on the Top Bar.,選擇指令在上方工具列上的顯示方式。
 ui.settings.interface.top_bar.labels.label,Top Bar layout with a caption beside each button icon.,Icons and Labels,圖示與標籤
 ui.settings.interface.top_bar.labels.tooltip,Help for the regular Top Bar layout.,Show command names alongside icons when space allows.,空間足夠時，在圖示旁顯示指令名稱。
 ui.settings.interface.top_bar.icons.label,Compact Top Bar layout with only command icons.,Icons Only,僅圖示
@@ -4897,7 +4897,7 @@ ui.settings.interface.window_density.comfortable.tooltip,Help for regular deskto
 ui.settings.interface.window_density.compact.label,Window layout that uses tighter spacing.,Compact,精簡
 ui.settings.interface.window_density.compact.tooltip,Help for compact desktop window spacing.,Fit more controls in each window without shrinking the text.,在每個視窗中容納更多控制項，且不縮小文字。
 ui.settings.interface.hud_density.label,Layout setting for the heads-up display around the table.,HUD Density,HUD 密度
-ui.settings.interface.hud_density.tooltip,Help for the HUD spacing setting. The Top Bar and Tools have separate settings.,"Choose the size and spacing of the player list, Rewind, rotation, lift, chat, Notes and End Turn.",選擇玩家清單、倒轉、旋轉、抬升、聊天、筆記與結束回合的大小與間距。
+ui.settings.interface.hud_density.tooltip,Help for the HUD spacing setting. The Top Bar and Tools have separate settings.,"Choose the size and spacing of the player list, Rewind, rotation, lift, chat, Notes and End Turn.",選擇玩家清單、倒轉、旋轉、抬昇、聊天、筆記與結束回合的大小與間距。
 ui.settings.interface.hud_density.comfortable.label,HUD layout with larger controls and player portraits.,Comfortable,舒適
 ui.settings.interface.hud_density.comfortable.tooltip,Help for the larger HUD layout.,Use larger player portraits and controls with more space between them.,使用較大的玩家頭像與控制項，彼此之間有更多空間。
 ui.settings.interface.hud_density.compact.label,HUD layout with smaller controls and player portraits.,Compact,精簡
