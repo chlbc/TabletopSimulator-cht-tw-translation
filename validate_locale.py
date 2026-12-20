@@ -6,7 +6,9 @@
     python validate_locale.py 原始檔.csv 翻譯檔.csv --allow-empty --strict
 
 檢查項目（[E] 為錯誤、[W] 為警告）：
-  1. 編碼：UTF-8、是否含 BOM、換行字元是否為 LF／CRLF 混用
+  1. 編碼：UTF-8、是否含 BOM
+  1b. 換行字元（獨立檢查）：翻譯檔的 CRLF／LF 必須與原始檔一致、不可混用；
+     其他欄位比對時會忽略 CRLF 與 LF 的差異（可用 --ignore-eol 關閉此檢查）
   2. 原始碼層級的 CSV 語法：每筆紀錄的逗號（欄位）數量、引號是否成對、
      引號欄位內的引號是否以 "" 跳脫、未加引號欄位是否含有引號／逗號／換行、
      結尾引號後是否有多餘文字、檔案結尾是否有未關閉的引號
@@ -82,16 +84,41 @@ def read_text(path, rep, label):
     except UnicodeDecodeError as e:
         rep.error(f"編碼：{label} 不是有效的 UTF-8（{e}）")
         text = data.decode("utf-8", errors="replace")
-    crlf = text.count("\r\n")
-    lf = text.count("\n") - crlf
-    cr = text.count("\r") - crlf
-    if crlf and lf:
-        rep.warn(f"換行：{label} 同時含有 CRLF（{crlf}）與 LF（{lf}）")
-    if cr:
-        rep.warn(f"換行：{label} 含有 {cr} 個單獨的 CR")
     if "\ufffd" in text:
         rep.error(f"編碼：{label} 含有無法解碼的字元（U+FFFD）")
     return text
+
+
+def eol_counts(text):
+    crlf = text.count("\r\n")
+    return crlf, text.count("\n") - crlf, text.count("\r") - crlf  # CRLF, LF, 單獨 CR
+
+
+def eol_style(c):
+    crlf, lf, cr = c
+    kinds = [n for n, v in (("CRLF", crlf), ("LF", lf), ("CR", cr)) if v]
+    if not kinds:
+        return "無換行"
+    return kinds[0] if len(kinds) == 1 else "混用（" + "、".join(kinds) + "）"
+
+
+def norm_nl(x):
+    """比對內容時，把 CRLF／CR 視為 LF，換行字元另由 check_eol 檢查。"""
+    return x.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def check_eol(o_text, t_text, rep):
+    """獨立的換行字元檢查：翻譯檔的換行字元必須與原始檔一致，且不可混用。"""
+    oc, tc = eol_counts(o_text), eol_counts(t_text)
+    os_, ts = eol_style(oc), eol_style(tc)
+    if ts.startswith("混用"):
+        rep.error(f"換行字元：翻譯檔混用多種換行字元：CRLF {tc[0]}、LF {tc[1]}、單獨 CR {tc[2]}")
+    elif ts != os_ and os_ != "無換行":
+        rep.error(f"換行字元：翻譯檔使用 {ts}（CRLF {tc[0]}、LF {tc[1]}、CR {tc[2]}），"
+                  f"原始檔使用 {os_}（CRLF {oc[0]}、LF {oc[1]}、CR {oc[2]}）。"
+                  "請將翻譯檔另存為與原始檔相同的換行字元")
+    if os_.startswith("混用"):
+        rep.warn(f"換行字元：原始檔混用多種換行字元：CRLF {oc[0]}、LF {oc[1]}、單獨 CR {oc[2]}")
 
 
 def scan_raw(text, rep, label):
@@ -230,12 +257,17 @@ def main():
     ap.add_argument("translated", help="翻譯後的語系檔")
     ap.add_argument("--allow-empty", action="store_true", help="允許翻譯欄留白（翻譯進行中使用）")
     ap.add_argument("--strict", action="store_true", help="把警告也視為失敗")
+    ap.add_argument("--ignore-eol", action="store_true", help="不檢查 CRLF／LF 換行字元是否與原始檔一致")
     ap.add_argument("--limit", type=int, default=20, help="每類訊息最多顯示幾筆（預設 20）")
     a = ap.parse_args()
 
     rep = Report(a.limit)
     o_text = read_text(a.original, rep, "原始檔")
     t_text = read_text(a.translated, rep, "翻譯檔")
+
+    # 0. 換行字元（CRLF／LF）獨立檢查
+    if not a.ignore_eol:
+        check_eol(o_text, t_text, rep)
 
     # 1. 原始碼層級：引號與逗號數量
     for label, text in (("原始檔", o_text), ("翻譯檔", t_text)):
@@ -296,11 +328,11 @@ def main():
             continue
         t = t_map[r[0]]
         key = r[0]
-        if t[1] != r[1] and key not in META_KEYS:
+        if norm_nl(t[1]) != norm_nl(r[1]) and key not in META_KEYS:
             rep.error(f"Desc 被修改：{key}")
-        if t[2] != r[2]:
+        if norm_nl(t[2]) != norm_nl(r[2]):
             rep.error(f"Default（原文）被修改：{key}")
-        src, dst = r[2], t[3]
+        src, dst = norm_nl(r[2]), norm_nl(t[3])
         if key in META_KEYS:
             continue  # _Title／_Author 為中繼資料，不做佔位符比對
         if dst == "":
