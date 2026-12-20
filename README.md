@@ -4,16 +4,13 @@
 
 此為[桌遊模擬器](https://store.steampowered.com/app/286160/Tabletop_Simulator/)的繁體中文（台灣）翻譯模組。
 
-本翻譯以 chinming17 大大的[〈正體中文化 Traditional Chinese）〉](https://steamcommunity.com/sharedfiles/filedetails/?id=2379619881)翻譯模組為基底，
-進一步進行在地化、用詞統一之處理，
-並修正少量可能之翻譯錯誤與錯置情況。
+適用於 lagacy 舊版的模組：
+- Steam 工作坊：https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113
+- GitHub：[legacy](./legacy/)
 
-以下為本模組之翻譯規格：
-- 語言：繁體中文（台灣）；正體字；zh-TW
-- 基底
-    - [chinming17〈正體中文化 Traditional Chinese）〉](https://steamcommunity.com/sharedfiles/filedetails/?id=2379619881)
-    - 工作坊 ID：2379619881
-    - 更新時間：2023 年 12 月 31 日 上午 4:42
+本翻譯使用 LLM 進行初步翻譯，
+而後進行在地化、用詞統一之處理，
+並修正少量可能之翻譯錯誤與錯置情況。
 
 若有任何建議或發現有翻譯錯誤等情況，
 歡迎發 Issue、Discussion 或 PR。
@@ -28,18 +25,15 @@
 
 ## Introduction
 
-This is a Traditional Chinese (Taiwan) translation mod for [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/).
+This is a Traditional Chinese (Taiwan) translation module for [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/).
 
-This translation is based on chinming17’s [“正體中文化 Traditional Chinese”](https://steamcommunity.com/sharedfiles/filedetails/?id=2379619881) translation mod,
-with further localization and terminology standardization,
-as well as corrections to a small number of possible translation errors and misplacements.
+For the lagacy version:
+- Steam Workshop：https://steamcommunity.com/sharedfiles/filedetails/?id=3578945113
+- GitHub：[legacy](./legacy/)
 
-The following are the translation specifications for this mod:
-- Language: Traditional Chinese (Taiwan); 正體字; zh-TW
-- Base
-    - [chinming17’s “正體中文化 Traditional Chinese”](https://steamcommunity.com/sharedfiles/filedetails/?id=2379619881)
-    - Workshop ID: 2379619881
-    - Last updated on December 31, 2023, at 4:42 AM
+This translation uses an LLM for the initial translation,
+followed by localization and terminology standardization,
+along with corrections to a small number of potential translation errors and misplaced translations。
 
 If you have any suggestions or find any translation errors,
 feel free to submit an issue, discussion or PR.
