@@ -1,4 +1,4 @@
-Key,Desc,Default,Chinese (Traditional)
+Key,Desc,Default,English
 _Title,My Translation,,
 _Author,CHLBC,,
 ui.tutorial.help.keyboard.instruction,Legacy tutorial instruction for opening and closing Help. Angle-bracket tokens represent keyboard controls; preserve tokens and line breaks.,"<?> or </> will bring up a menu with all the controls.
