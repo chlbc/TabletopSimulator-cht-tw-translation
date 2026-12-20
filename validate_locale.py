@@ -10,12 +10,20 @@
   2. 原始碼層級的 CSV 語法：每筆紀錄的逗號（欄位）數量、引號是否成對、
      引號欄位內的引號是否以 "" 跳脫、未加引號欄位是否含有引號／逗號／換行、
      結尾引號後是否有多餘文字、檔案結尾是否有未關閉的引號
-  3. 標題列與欄位數：必須為 4 欄，且前 3 欄標題與原始檔相同
+  3. 檔案開頭：必須為
+         Key,Desc,Default,（翻譯語言）
+         _Title,（翻譯標題）,,
+         _Author,（翻譯作者）,,
+     三個值（翻譯語言、翻譯標題、翻譯作者）只要有值即可，不檢查內容，
+     並會顯示在驗證結果的最前面。另外要求每列為 4 欄，前 3 欄標題與原始檔相同
   4. Key：原始檔的 Key 是否全部存在、有無多出的 Key、有無重複、順序是否相同
-  5. Key／Desc／Default 三欄內容是否與原始檔完全相同（不可被誤改）
+  5. Key／Desc／Default 三欄內容是否與原始檔完全相同（不可被誤改；
+     _Title／_Author 的 Desc 為翻譯標題與作者，不比對）
   6. 翻譯欄：是否留白、前後有無多餘空白、有無殘留的「⏎」符號
   7. 佔位符：{0}、{1:N0} 等大括號；[b]、[FF0000] 等方括號；
-     <Left Click> 等角括號代號與換行數量是否與原文一致
+     換行數量是否與原文一致
+  8. 以 <> 包裹的文字（如 <Left Click>）：原文與翻譯必須完全相同，
+     僅 ANGLE_EXCEPTIONS 例外列表中的項目允許被翻譯或改寫
 """
 import argparse
 import csv
@@ -25,6 +33,14 @@ import sys
 from collections import Counter
 
 EXPECTED_COLS = 4
+META_KEYS = ("_Title", "_Author")
+
+# 例外列表：這些以 <> 包裹的原文可以任意翻譯（保留 <>、換成其他括號或改寫都可以）。
+# 其餘所有 <...> 文字，原文與翻譯必須完全一樣。要新增例外請加在這裡。
+ANGLE_EXCEPTIONS = {
+    "<Root Folder>",
+    "<Add description...>",
+}
 BRACE = re.compile(r"\{[^{}\n]*\}")
 SQUARE = re.compile(r"\[/?[A-Za-z0-9]{1,8}\]")
 ANGLE = re.compile(r"<[^<>\n]{1,40}>")
@@ -147,6 +163,63 @@ def parse(text, rep, label):
         return []
 
 
+def meta_values(rows):
+    """回傳 (翻譯語言, 翻譯標題, 翻譯作者)；找不到則為空字串。"""
+    lang = rows[0][3].strip() if rows and len(rows[0]) > 3 else ""
+    found = {}
+    for r in rows[1:]:
+        if r and r[0] in META_KEYS and r[0] not in found and len(r) > 1:
+            found[r[0]] = r[1].strip()
+    return lang, found.get("_Title", ""), found.get("_Author", "")
+
+
+def print_meta(rows):
+    lang, title, author = meta_values(rows)
+    print("=" * 60)
+    print(f"翻譯語言：{lang or '（無）'}")
+    print(f"翻譯標題：{title or '（無）'}")
+    print(f"翻譯作者：{author or '（無）'}")
+    print("=" * 60)
+
+
+def check_meta(rows, rep):
+    """檢查檔案開頭的語言、標題、作者三個值是否存在（不檢查內容）。"""
+    lang, title, author = meta_values(rows)
+    if not lang:
+        rep.error("開頭：標題列第 4 欄（翻譯語言）不可為空")
+    for pos, key, val, name in ((1, "_Title", title, "翻譯標題"), (2, "_Author", author, "翻譯作者")):
+        if len(rows) <= pos or not rows[pos] or rows[pos][0] != key:
+            got = rows[pos][0] if len(rows) > pos and rows[pos] else "（無）"
+            rep.error(f"開頭：檔案第 {pos + 1} 筆紀錄應為 {key}，實際為 {got}")
+            continue
+        r = rows[pos]
+        if not val:
+            rep.error(f"開頭：{key} 的 Desc 欄（{name}）不可為空")
+        if len(r) > 2 and r[2] != "":
+            rep.error(f"開頭：{key} 的 Default 欄必須為空")
+        if len(r) > 3 and r[3] != "":
+            rep.error(f"開頭：{key} 的第 4 欄必須為空（{name}請填在 Desc 欄）")
+
+
+def angle_problem(src, dst):
+    """<> 包裹的文字須與原文完全相同；例外列表中的項目可被翻譯。無問題回傳 None。"""
+    s_tok, d_tok = ANGLE.findall(src), ANGLE.findall(dst)
+    exc_count = sum(1 for t in s_tok if t in ANGLE_EXCEPTIONS)
+    need = Counter(t for t in s_tok if t not in ANGLE_EXCEPTIONS)
+    have = Counter(d_tok)
+    missing, leftover = need - have, have - need
+    n_left = sum(leftover.values())
+    # 例外項目被翻譯後可能不再是 <...> 形式，所以多出的 <...> 最多只能有例外項目那麼多個
+    if not missing and n_left <= exc_count:
+        return None
+    parts = []
+    if missing:
+        parts.append(f"遺失或被修改：{sorted(missing.elements())}")
+    if n_left > exc_count:
+        parts.append(f"翻譯中多出 {sorted(leftover.elements())}（例外項目共 {exc_count} 個）")
+    return "必須與原文完全相同，" + "；".join(parts)
+
+
 def tokens(pattern, s):
     return sorted(pattern.findall(s))
 
@@ -173,19 +246,19 @@ def main():
                           f"（應為 {EXPECTED_COLS} 欄，即 {EXPECTED_COLS - 1} 個欄位分隔逗號）")
 
     o_rows, t_rows = parse(o_text, rep, "原始檔"), parse(t_text, rep, "翻譯檔")
+    print_meta(t_rows)
     if not o_rows or not t_rows:
         rep.dump()
         print("\n結果：失敗（無法解析）")
         sys.exit(1)
 
-    # 2. 標題列
+    # 2. 標題列與檔案開頭
     o_head, t_head = o_rows[0], t_rows[0]
     if len(t_head) != EXPECTED_COLS:
         rep.error(f"標題：翻譯檔標題列有 {len(t_head)} 欄，應為 {EXPECTED_COLS} 欄")
     if t_head[:3] != o_head[:3]:
         rep.error(f"標題：前 3 欄標題不同，原始 {o_head[:3]}，翻譯 {t_head[:3]}")
-    if t_head[3:] != o_head[3:]:
-        rep.warn(f"標題：第 4 欄標題由 {o_head[3:]} 變為 {t_head[3:]}")
+    check_meta(t_rows, rep)
 
     # 3. 欄位數（csv 模組層級）
     o_body = [r for r in o_rows[1:]]
@@ -223,12 +296,12 @@ def main():
             continue
         t = t_map[r[0]]
         key = r[0]
-        if t[1] != r[1]:
+        if t[1] != r[1] and key not in META_KEYS:
             rep.error(f"Desc 被修改：{key}")
         if t[2] != r[2]:
             rep.error(f"Default（原文）被修改：{key}")
         src, dst = r[2], t[3]
-        if key.startswith("_"):
+        if key in META_KEYS:
             continue  # _Title／_Author 為中繼資料，不做佔位符比對
         if dst == "":
             if not a.allow_empty:
@@ -242,9 +315,9 @@ def main():
             rep.error(f"佔位符 {{}}：{key} 原文 {tokens(BRACE, src)} ≠ 翻譯 {tokens(BRACE, dst)}")
         if tokens(SQUARE, src) != tokens(SQUARE, dst):
             rep.error(f"標籤 []：{key} 原文 {tokens(SQUARE, src)} ≠ 翻譯 {tokens(SQUARE, dst)}")
-        if tokens(ANGLE, src) != tokens(ANGLE, dst):
-            rep.warn(f"角括號 <>：{key} 原文 {tokens(ANGLE, src)} ≠ 翻譯 {tokens(ANGLE, dst)}"
-                     "（若是刻意翻譯的可見文字可忽略）")
+        problem = angle_problem(src, dst)
+        if problem:
+            rep.error(f"角括號 <>：{key} {problem}")
         if src.count("\n") != dst.count("\n"):
             rep.error(f"換行數：{key} 原文 {src.count(chr(10))} 行 ≠ 翻譯 {dst.count(chr(10))} 行")
 
