@@ -23,12 +23,11 @@
 
 ## Introduction
 
-This is a Traditional Chinese (Taiwan) translation module for [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/).
+This is a Traditional Chinese (Taiwan) translation mod for [Tabletop Simulator](https://store.steampowered.com/app/286160/Tabletop_Simulator/).
 
-For the lagacy version: [legacy](./legacy/)
+For the legacy version: [legacy](./legacy/)
 
-This translation uses an LLM for the initial translation,
-followed by proofreading, localization, and terminology standardization。
+This translation was initially generated using an LLM, followed by proofreading, localization, and terminology standardization.
 
 If you have any suggestions or find any translation errors,
 feel free to submit an issue, discussion or PR.
