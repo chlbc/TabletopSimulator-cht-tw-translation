@@ -71,7 +71,7 @@
 多人連線,Ban,禁止加入,與 Block 區分
 多人連線,Block / Blocked,封鎖 / 已封鎖,
 多人連線,Mute / Unmute,靜音 / 取消靜音,
-多人連線,Promote / Promoted,升為管理員 / 管理員,
+多人連線,Promote / Promoted,陞為管理員 / 管理員,
 多人連線,Demote,取消管理員,
 多人連線,Admin,管理員,
 多人連線,Team,隊伍,
@@ -450,10 +450,10 @@
 輸入與按鍵,Cursor Speed / Deadzone,游標速度 / 死區,
 輸入與按鍵,On-Screen Keyboard,螢幕鍵盤,
 輸入與按鍵,Camera Up / Down / Left / Right,視角上 / 下 / 左 / 右,
-輸入與按鍵,Fly Up / Down,上升 / 下降,
+輸入與按鍵,Fly Up / Down,上昇 / 下降,
 輸入與按鍵,Hold Rotate,按住旋轉,
 輸入與按鍵,Rotation Step,旋轉單位角度,
-輸入與按鍵,Lift Height,抬升高度,
+輸入與按鍵,Lift Height,抬昇高度,
 VR,VR,VR,不翻
 VR,Laser Pointer,雷射指標,
 VR,Physical Hands,實體手部,
@@ -713,6 +713,9 @@ VR,Inertia,慣性,
 音樂與字型,Track,曲目,
 音樂與字型,Audio clip,音訊片段,
 音樂與字型,Amaranth / Inconsolata,不翻,字型名稱
+人稱與語氣,You,您,
+人稱與語氣,Your,您的,
+人稱與語氣,Yourself,您自己,
 翻譯格式規則,{0} {1} {2} …,原樣保留,可移動位置，不可更動編號；含格式如 {0:N0}、{0:P0} 一併保留
 翻譯格式規則,<Left Click> <Right Bumper> <Esc> 等,原樣保留,<> 內為控制項代號，英文保留不翻
 翻譯格式規則,<Root Folder> <Player> <Add description...>,保留角括號,角括號為可見標點；<Root Folder> 可譯為 <根資料夾>、<Player> 譯為 <玩家>（待確認）
